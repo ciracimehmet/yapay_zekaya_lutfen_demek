@@ -1,0 +1,1 @@
+# yapay_zekaya_lutfen_demek
